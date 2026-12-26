@@ -35,11 +35,11 @@ function Landing() {
         <div className="landing-actions">
           <a
             className="landing-btn landing-btn-primary"
-            href="https://madabolic.com"
+            href="https://app.madabolic.com/download"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Visit MADabolic.com
+            Download the App
           </a>
         </div>
       </main>
